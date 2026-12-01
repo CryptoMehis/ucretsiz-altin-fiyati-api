@@ -1,6 +1,8 @@
 # Paket yayını: GitHub'da bir "Release" yayınlanınca (ya da Actions → "Paketleri yayınla" → Run workflow)
 # npm ve PyPI'ye `altin-fiyati` paketini yayınlar.
-#   npm  : depo sırrı NPM_TOKEN (npmjs.com → Access Tokens → Granular, "Read and write").
+#   npm  : Trusted Publishing (OIDC, jetonsuz): npmjs.com → paket → Settings → Trusted Publisher →
+#          GitHub Actions, CryptoMehis / ucretsiz-altin-fiyati-api / yayin.yml. (İlk yayın NPM_TOKEN ile yapıldı;
+#          sır silinse de çalışır.)
 #   PyPI : jeton YOK — PyPI "Trusted Publisher" (pending publisher) ile OIDC.
 #          PyPI'de: proje altin-fiyati, sahip CryptoMehis, depo ucretsiz-altin-fiyati-api,
 #          iş akışı yayin.yml, ortam pypi.
@@ -36,6 +38,7 @@ jobs:
         with:
           node-version: 22
           registry-url: https://registry.npmjs.org
+      - run: npm install -g npm@latest # Trusted Publishing için npm 11.5+
       - run: npm ci
       - run: npm test
       - run: npm publish --provenance --access public
