@@ -1,0 +1,65 @@
+# Paket yayını: GitHub'da bir "Release" yayınlanınca (ya da Actions → "Paketleri yayınla" → Run workflow)
+# npm ve PyPI'ye `altin-fiyati` paketini yayınlar.
+#   npm  : depo sırrı NPM_TOKEN (npmjs.com → Access Tokens → Granular, "Read and write").
+#   PyPI : jeton YOK — PyPI "Trusted Publisher" (pending publisher) ile OIDC.
+#          PyPI'de: proje altin-fiyati, sahip CryptoMehis, depo ucretsiz-altin-fiyati-api,
+#          iş akışı yayin.yml, ortam pypi.
+name: Paketleri yayınla
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      hedef:
+        description: "Nereye yayınlansın"
+        type: choice
+        options: [ikisi, npm, pypi]
+        default: ikisi
+
+permissions:
+  contents: read
+
+jobs:
+  npm:
+    if: github.event_name == 'release' || inputs.hedef != 'pypi'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write # npm provenance
+    defaults:
+      run:
+        working-directory: paketler/npm/altin-fiyati
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          registry-url: https://registry.npmjs.org
+      - run: npm ci
+      - run: npm test
+      - run: npm publish --provenance --access public
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+
+  pypi:
+    if: github.event_name == 'release' || inputs.hedef != 'npm'
+    runs-on: ubuntu-latest
+    environment: pypi
+    permissions:
+      contents: read
+      id-token: write # PyPI trusted publishing
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Test ve paket
+        working-directory: paketler/pypi/altin-fiyati
+        run: |
+          python -m pip install --upgrade build
+          PYTHONPATH=src python -m unittest discover -s tests -v
+          python -m build
+      - uses: pypa/gh-action-pypi-publish@release/v1
+        with:
+          packages-dir: paketler/pypi/altin-fiyati/dist

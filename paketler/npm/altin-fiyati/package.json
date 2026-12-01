@@ -1,0 +1,63 @@
+{
+  "name": "altin-fiyati",
+  "version": "1.0.0",
+  "description": "Free gold price API for Turkey: live gram gold, çeyrek, yarım, tam, 22/14 karat and bullion prices in TRY (JSON). Free key, attribution required. Ücretsiz altın fiyatı API'si: canlı gram altın, çeyrek, yarım, tam, 22/14 ayar ve külçe fiyatları (TL, JSON). Zero dependencies.",
+  "keywords": [
+    "altin-fiyati",
+    "altın fiyatı",
+    "gold-price",
+    "gold-price-api",
+    "free-api",
+    "ucretsiz",
+    "turkey",
+    "turkish",
+    "try",
+    "gram-altin",
+    "ceyrek",
+    "22-ayar",
+    "kulce",
+    "bullion",
+    "jewelry",
+    "mcp"
+  ],
+  "homepage": "https://mehis.com.tr/fiyat-api",
+  "bugs": {
+    "url": "https://github.com/CryptoMehis/ucretsiz-altin-fiyati-api/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CryptoMehis/ucretsiz-altin-fiyati-api.git",
+    "directory": "paketler/npm/altin-fiyati"
+  },
+  "license": "MIT",
+  "author": "Mehis Kuyumculuk (https://mehis.com.tr)",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "bin": {
+    "altin-fiyati": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test test/*.test.mjs",
+    "prepublishOnly": "npm test"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}

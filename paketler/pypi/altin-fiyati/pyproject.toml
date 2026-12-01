@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "altin-fiyati"
+version = "1.0.0"
+description = "Free gold price API for Turkey: live gram gold, çeyrek, yarım, tam, 22/14 karat and bullion prices in TRY (JSON). Free key, attribution required. Ücretsiz altın fiyatı API’si: canlı gram altın, çeyrek, yarım, tam, 22/14 ayar ve külçe fiyatları (TL, JSON)."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Mehis Kuyumculuk" }]
+requires-python = ">=3.9"
+dependencies = []
+keywords = ["altin fiyati", "altın fiyatı", "gold price", "gold price api", "free api", "turkey", "turkish lira", "gram altin", "ceyrek", "22 ayar", "kulce", "bullion", "mcp"]
+classifiers = [
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Office/Business :: Financial",
+  "Natural Language :: Turkish",
+  "Natural Language :: English",
+]
+
+[project.urls]
+Homepage = "https://mehis.com.tr/fiyat-api"
+Documentation = "https://mehis.com.tr/fiyat-api"
+Source = "https://github.com/CryptoMehis/ucretsiz-altin-fiyati-api"
+
+[project.scripts]
+altin-fiyati = "altin_fiyati.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

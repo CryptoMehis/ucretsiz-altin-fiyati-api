@@ -1,0 +1,28 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "tr.com.mehis/ucretsiz-altin-fiyati",
+  "title": "Free Gold Price API (Turkey)",
+  "description": "Free gold price API for Turkey: live gram gold & çeyrek prices in TRY (JSON). Free key, attribution.",
+  "version": "1.0.0",
+  "websiteUrl": "https://mehis.com.tr/fiyat-api",
+  "icons": [
+    {
+      "src": "https://mehis.com.tr/gorsel/logo-gold-120.png",
+      "mimeType": "image/png"
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.mehis.com.tr/mcp",
+      "headers": [
+        {
+          "name": "X-Mehis-Anahtar",
+          "description": "Free API key from https://mehis.com.tr/fiyat-api (email + website, one minute)",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
