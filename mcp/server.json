@@ -3,8 +3,12 @@
   "name": "tr.com.mehis/ucretsiz-altin-fiyati",
   "title": "Free Gold Price API (Turkey)",
   "description": "Free gold price API for Turkey: live gram gold & çeyrek prices in TRY (JSON). Free key, attribution.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://mehis.com.tr/fiyat-api",
+  "repository": {
+    "url": "https://github.com/CryptoMehis/ucretsiz-altin-fiyati-api",
+    "source": "github"
+  },
   "icons": [
     {
       "src": "https://mehis.com.tr/gorsel/logo-gold-120.png",
