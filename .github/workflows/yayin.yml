@@ -2,7 +2,7 @@
 # npm ve PyPI'ye `altin-fiyati` paketini yayınlar.
 #   npm  : Trusted Publishing (OIDC, jetonsuz): npmjs.com → paket → Settings → Trusted Publisher →
 #          GitHub Actions, CryptoMehis / ucretsiz-altin-fiyati-api / yayin.yml. (İlk yayın NPM_TOKEN ile yapıldı;
-#          sır silinse de çalışır.)
+#          artık sır kullanılmıyor.)
 #   PyPI : jeton YOK — PyPI "Trusted Publisher" (pending publisher) ile OIDC.
 #          PyPI'de: proje altin-fiyati, sahip CryptoMehis, depo ucretsiz-altin-fiyati-api,
 #          iş akışı yayin.yml, ortam pypi.
@@ -42,8 +42,6 @@ jobs:
       - run: npm ci
       - run: npm test
       - run: npm publish --provenance --access public
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
 
   pypi:
     if: github.event_name == 'release' || inputs.hedef != 'npm'
