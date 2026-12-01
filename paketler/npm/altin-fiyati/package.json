@@ -58,6 +58,7 @@
     "prepublishOnly": "npm test"
   },
   "devDependencies": {
+    "@types/node": "^22.20.7",
     "typescript": "^5.9.3"
   }
 }
