@@ -41,7 +41,7 @@
     }
   },
   "bin": {
-    "altin-fiyati": "./dist/cli.js"
+    "altin-fiyati": "dist/cli.js"
   },
   "files": [
     "dist",
