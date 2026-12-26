@@ -19,6 +19,8 @@ buy/sell prices in TRY, as JSON. Free key, no card, no paid tier.
 | AI assistants | MCP server `https://api.mehis.com.tr/mcp` |
 | SDKs | `npm i altin-fiyati` · `pip install altin-fiyati` |
 
+Pick items and copy ready code: https://cryptomehis.github.io/ucretsiz-altin-fiyati-api/ ([English](https://cryptomehis.github.io/ucretsiz-altin-fiyati-api/en/))
+
 Data source: the live price board of [Mehis Kuyumculuk](https://mehis.com.tr/fiyatlar), a jeweller in Burhaniye, Türkiye.
 
 ## Quick start
