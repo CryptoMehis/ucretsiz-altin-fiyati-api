@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ücretsiz altın fiyatı API&#x27;si: kod örnekleri ve kalem kodları</title>
+<meta name="description" content="Sitenize canlı gram, çeyrek, tam, külçe ve bilezik fiyatı ekleyin. Kalemi seçin, curl, JavaScript, Python, PHP ya da hazır kutu kodunu kopyalayın. Ücretsiz.">
+<link rel="canonical" href="https://cryptomehis.github.io/ucretsiz-altin-fiyati-api/">
+<link rel="alternate" hreflang="tr" href="https://cryptomehis.github.io/ucretsiz-altin-fiyati-api/">
+<link rel="alternate" hreflang="en" href="https://cryptomehis.github.io/ucretsiz-altin-fiyati-api/en/">
+<link rel="alternate" hreflang="x-default" href="https://cryptomehis.github.io/ucretsiz-altin-fiyati-api/en/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ücretsiz altın fiyatı API&#x27;si: kod örnekleri ve kalem kodları">
+<meta property="og:description" content="Sitenize canlı gram, çeyrek, tam, külçe ve bilezik fiyatı ekleyin. Kalemi seçin, curl, JavaScript, Python, PHP ya da hazır kutu kodunu kopyalayın. Ücretsiz.">
+<meta property="og:url" content="https://cryptomehis.github.io/ucretsiz-altin-fiyati-api/">
+<meta property="og:image" content="https://cryptomehis.github.io/ucretsiz-altin-fiyati-api/og-tr.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#fbf9f6">
+<link rel="icon" href="logo.png" type="image/png">
+<link rel="preload" href="fonts/cormorant-garamond-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Ücretsiz altın fiyatı API'si: kod örnekleri ve kalem kodları", "description": "Sitenize canlı gram, çeyrek, tam, külçe ve bilezik fiyatı ekleyin. Kalemi seçin, curl, JavaScript, Python, PHP ya da hazır kutu kodunu kopyalayın. Ücretsiz.", "inLanguage": "tr", "url": "https://cryptomehis.github.io/ucretsiz-altin-fiyati-api/", "about": {"@type": "WebAPI", "name": "Ücretsiz altın fiyatı API'si", "documentation": "https://mehis.com.tr/fiyat-api", "termsOfService": "https://mehis.com.tr/fiyat-api/sartlar", "provider": {"@type": "Organization", "name": "Mehis Kuyumculuk", "url": "https://mehis.com.tr/"}}}</script>
+</head>
+<body>
+<header class="ust"><b><img src="logo.png" width="40" height="40" alt="">Altın fiyatı API'si</b><a href="en/" hreflang="en" lang="en">English</a><a href="https://github.com/CryptoMehis/ucretsiz-altin-fiyati-api">GitHub</a></header>
+<main>
+<div class="giris">
+<h1>Ücretsiz altın fiyatı API'si</h1>
+<div><p>Türkiye'deki gram, çeyrek, yarım, tam, ata, gremse, külçe ve bilezik fiyatlarını alış ve satış olarak, TL ile, JSON biçiminde verir. Fiyatlar <a href="https://mehis.com.tr/fiyatlar">Mehis Kuyumculuk'un canlı fiyat tahtasından</a> gelir ve 20 saniyede bir yenilenir.</p>
+<div class="eylem"><a class="dugme" href="https://mehis.com.tr/fiyat-api/kayit">Ücretsiz anahtar al</a><a href="https://mehis.com.tr/fiyat-api">Bütün doküman</a></div></div>
+</div>
+<div class="tezgah">
+<div class="tepsi"><h2>Hangi fiyat lazım?</h2><p>Kalemlere dokunun, kod ona göre değişsin. Hiçbirini seçmezseniz hepsi gelir. Sikkeler ağırlıklarına göre çizildi.</p>
+<fieldset><legend>Yeni tarihli ziynet</legend><div class="sira"><button type="button" data-kod="zyeni-ceyrek" aria-pressed="true"><svg style="--w:35.1" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="49" fill="currentColor"/><circle cx="50" cy="50" r="46" fill="none" stroke="#1c1a17" stroke-opacity=".5" stroke-width="4" stroke-dasharray="1.6 2.2"/><circle cx="50" cy="50" r="37" fill="none" stroke="#1c1a17" stroke-opacity=".45" stroke-width="1.6"/></svg><span>Çeyrek</span></button><button type="button" data-kod="zyeni-yarim" aria-pressed="false"><svg style="--w:49.6" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="49" fill="currentColor"/><circle cx="50" cy="50" r="46" fill="none" stroke="#1c1a17" stroke-opacity=".5" stroke-width="4" stroke-dasharray="1.6 2.2"/><circle cx="50" cy="50" r="37" fill="none" stroke="#1c1a17" stroke-opacity=".45" stroke-width="1.6"/></svg><span>Yarım</span></button><button type="button" data-kod="zyeni-tam" aria-pressed="false"><svg style="--w:70.2" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="49" fill="currentColor"/><circle cx="50" cy="50" r="46" fill="none" stroke="#1c1a17" stroke-opacity=".5" stroke-width="4" stroke-dasharray="1.6 2.2"/><circle cx="50" cy="50" r="37" fill="none" stroke="#1c1a17" stroke-opacity=".45" stroke-width="1.6"/></svg><span>Tam</span></button><button type="button" data-kod="zyeni-ata" aria-pressed="false"><svg style="--w:71.2" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="49" fill="currentColor"/><circle cx="50" cy="50" r="46" fill="none" stroke="#1c1a17" stroke-opacity=".5" stroke-width="4" stroke-dasharray="1.6 2.2"/><circle cx="50" cy="50" r="37" fill="none" stroke="#1c1a17" stroke-opacity=".45" stroke-width="1.6"/></svg><span>Ata</span></button><button type="button" data-kod="zyeni-gremse" aria-pressed="false"><svg style="--w:111.0" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="49" fill="currentColor"/><circle cx="50" cy="50" r="46" fill="none" stroke="#1c1a17" stroke-opacity=".5" stroke-width="4" stroke-dasharray="1.6 2.2"/><circle cx="50" cy="50" r="37" fill="none" stroke="#1c1a17" stroke-opacity=".45" stroke-width="1.6"/></svg><span>Gremse</span></button></div></fieldset>
+<fieldset class=eski><legend>Eski tarihli ziynet</legend><div class="sira"><button type="button" data-kod="zeski-ceyrek" aria-pressed="false"><svg style="--w:35.1" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="49" fill="currentColor"/><circle cx="50" cy="50" r="46" fill="none" stroke="#1c1a17" stroke-opacity=".5" stroke-width="4" stroke-dasharray="1.6 2.2"/><circle cx="50" cy="50" r="37" fill="none" stroke="#1c1a17" stroke-opacity=".45" stroke-width="1.6"/></svg><span>Çeyrek</span></button><button type="button" data-kod="zeski-yarim" aria-pressed="false"><svg style="--w:49.6" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="49" fill="currentColor"/><circle cx="50" cy="50" r="46" fill="none" stroke="#1c1a17" stroke-opacity=".5" stroke-width="4" stroke-dasharray="1.6 2.2"/><circle cx="50" cy="50" r="37" fill="none" stroke="#1c1a17" stroke-opacity=".45" stroke-width="1.6"/></svg><span>Yarım</span></button><button type="button" data-kod="zeski-tam" aria-pressed="false"><svg style="--w:70.2" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="49" fill="currentColor"/><circle cx="50" cy="50" r="46" fill="none" stroke="#1c1a17" stroke-opacity=".5" stroke-width="4" stroke-dasharray="1.6 2.2"/><circle cx="50" cy="50" r="37" fill="none" stroke="#1c1a17" stroke-opacity=".45" stroke-width="1.6"/></svg><span>Tam</span></button><button type="button" data-kod="zeski-ata" aria-pressed="false"><svg style="--w:71.2" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="49" fill="currentColor"/><circle cx="50" cy="50" r="46" fill="none" stroke="#1c1a17" stroke-opacity=".5" stroke-width="4" stroke-dasharray="1.6 2.2"/><circle cx="50" cy="50" r="37" fill="none" stroke="#1c1a17" stroke-opacity=".45" stroke-width="1.6"/></svg><span>Ata</span></button><button type="button" data-kod="zeski-gremse" aria-pressed="false"><svg style="--w:111.0" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="49" fill="currentColor"/><circle cx="50" cy="50" r="46" fill="none" stroke="#1c1a17" stroke-opacity=".5" stroke-width="4" stroke-dasharray="1.6 2.2"/><circle cx="50" cy="50" r="37" fill="none" stroke="#1c1a17" stroke-opacity=".45" stroke-width="1.6"/></svg><span>Gremse</span></button></div></fieldset>
+<fieldset><legend>24 ayar külçe</legend><div class="sira"><button type="button" data-kod="kulce-kulce-1" aria-pressed="false"><svg style="--w:20" viewBox="0 0 20 28" aria-hidden="true"><rect width="20" height="28" rx="3.0" fill="currentColor"/><rect x="2.8" y="2.8" width="14.4" height="22.4" rx="2" fill="none" stroke="#1c1a17" stroke-opacity=".45" stroke-width="1.4"/></svg><span>1 gr</span></button><button type="button" data-kod="kulce-kulce-5-10" aria-pressed="false"><svg style="--w:28" viewBox="0 0 28 40" aria-hidden="true"><rect width="28" height="40" rx="3.0" fill="currentColor"/><rect x="3.9" y="3.9" width="20.2" height="32.2" rx="2" fill="none" stroke="#1c1a17" stroke-opacity=".45" stroke-width="1.4"/></svg><span>5–10 gr</span></button><button type="button" data-kod="kulce-kulce-20" aria-pressed="false"><svg style="--w:36" viewBox="0 0 36 52" aria-hidden="true"><rect width="36" height="52" rx="3.2" fill="currentColor"/><rect x="5.0" y="5.0" width="25.9" height="41.9" rx="2" fill="none" stroke="#1c1a17" stroke-opacity=".45" stroke-width="1.4"/></svg><span>20 gr</span></button><button type="button" data-kod="kulce-kulce-50-100" aria-pressed="false"><svg style="--w:46" viewBox="0 0 46 66" aria-hidden="true"><rect width="46" height="66" rx="4.1" fill="currentColor"/><rect x="6.4" y="6.4" width="33.1" height="53.1" rx="2" fill="none" stroke="#1c1a17" stroke-opacity=".45" stroke-width="1.4"/></svg><span>50–100 gr</span></button><button type="button" data-kod="kulce-kulce-250-1000" aria-pressed="false"><svg style="--w:60" viewBox="0 0 60 84" aria-hidden="true"><rect width="60" height="84" rx="5.4" fill="currentColor"/><rect x="8.4" y="8.4" width="43.2" height="67.2" rx="2" fill="none" stroke="#1c1a17" stroke-opacity=".45" stroke-width="1.4"/></svg><span>250–1000 gr</span></button></div></fieldset>
+<fieldset><legend>22 ve 14 ayar</legend><div class="sira"><button type="button" data-kod="islenmis-gram22" aria-pressed="true"><svg style="--w:44" viewBox="0 0 44 30" aria-hidden="true"><path d="M5 19 13 5l14-3 12 9 3 11-13 7-17-1z" fill="currentColor"/><path d="m13 5 7 11 19-5M20 16l-8 12M20 16l9 13" fill="none" stroke="#1c1a17" stroke-opacity=".45" stroke-width="1.4"/></svg><span>22 ayar gram</span></button><button type="button" data-kod="islenmis-bilezik22" aria-pressed="false"><svg style="--w:66" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="42" fill="none" stroke="currentColor" stroke-width="13"/></svg><span>22 ayar bilezik</span></button><button type="button" data-kod="islenmis-bilezik22rsc" aria-pressed="false"><svg style="--w:66" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="42" fill="none" stroke="currentColor" stroke-width="13"/><circle cx="50" cy="50" r="42" fill="none" stroke="#1c1a17" stroke-opacity=".55" stroke-width="13" stroke-dasharray="3 10.2"/></svg><span>Ray, Şarnel, CNC</span></button><button type="button" data-kod="islenmis-ayar14" aria-pressed="false"><svg style="--w:40;color:#e8d5a3" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="42" fill="none" stroke="currentColor" stroke-width="13"/></svg><span>14 ayar</span></button></div></fieldset>
+</div>
+<div class="kod"><h2>Kodu alın</h2>
+<div class="sekme" role="tablist" aria-label="Kodu alın"><button type="button" role="tab" id="s-js" data-dil="js" aria-controls="panel" aria-selected="true">JavaScript</button><button type="button" role="tab" id="s-curl" data-dil="curl" aria-controls="panel" aria-selected="false" tabindex=-1>curl</button><button type="button" role="tab" id="s-python" data-dil="python" aria-controls="panel" aria-selected="false" tabindex=-1>Python</button><button type="button" role="tab" id="s-php" data-dil="php" aria-controls="panel" aria-selected="false" tabindex=-1>PHP</button><button type="button" role="tab" id="s-html" data-dil="html" aria-controls="panel" aria-selected="false" tabindex=-1>Hazır kutu</button></div>
+<pre id="panel" role="tabpanel" aria-labelledby="s-js" tabindex="0"><code id="ornek-kod">const yanit = await fetch(
+  "https://api.mehis.com.tr/v1/fiyatlar?kalemler=zyeni-ceyrek,islenmis-gram22",
+  { headers: { "X-Mehis-Anahtar": process.env.MEHIS_ANAHTAR } }
+);
+if (!yanit.ok) throw new Error(`API ${yanit.status}`);
+
+const { kalemler, kaynak } = await yanit.json();
+for (const k of kalemler) console.log(k.ad, k.alis, k.satis);
+console.log(kaynak.atifHtml);</code></pre>
+<button type="button" class="kopya" id="kopyala" data-tamam="Kopyalandı" aria-live="polite">Kodu kopyala</button>
+<p class="not">Yanıtla gelen <code>kaynak.atifHtml</code> bağlantısını fiyatın yanında gösterin. API'nin tek şartı bu.</p></div>
+</div>
+<section class="iki"><div><h2>Gelen yanıt</h2><p>Rakamlar örnektir. Alan adları değişmez, kodunuzu bunlara göre yazabilirsiniz.</p>
+<dl><dt><code>alis</code></dt><dd>Kuyumcunun sizden aldığı fiyat, TL.</dd><dt><code>satis</code></dt><dd>Kuyumcunun size sattığı fiyat, TL.</dd><dt><code>birim</code></dt><dd><code>gram</code> ya da <code>adet</code>. Ziynet altınlar adet, diğerleri gram fiyatıdır.</dd><dt><code>degisimYuzde</code></dt><dd>Satış fiyatının yaklaşık 24 saat önceye göre değişimi. Bilinmiyorsa <code>null</code>.</dd><dt><code>durum</code></dt><dd>Fiyatlar durdurulduğunda yanıt 200 yerine 503 döner. O sırada eski fiyatı göstermeyin.</dd></dl></div>
+<pre tabindex="0"><code>{
+  "kaynak": {
+    "ad": "Mehis Kuyumculuk",
+    "url": "https://mehis.com.tr/fiyatlar",
+    "atifHtml": "&lt;a href=\"https://mehis.com.tr/fiyatlar\"&gt;Kaynak: Mehis Kuyumculuk&lt;/a&gt;"
+  },
+  "guncelleme": "2026-11-30T09:15:20.000Z",
+  "durum": "canli",
+  "kalemler": [
+    {
+      "kod": "zyeni-ceyrek",
+      "ad": "Yeni Çeyrek",
+      "grup": "ziynet-yeni",
+      "birim": "adet",
+      "alis": 10120,
+      "satis": 10270,
+      "paraBirimi": "TRY",
+      "degisimYuzde": 0.42
+    }
+  ]
+}</code></pre></section>
+<section><h2>Kalem kodları</h2><p>Her kalemin kodu değişmez. Adına tıklarsanız o altının bugünkü fiyatını ve grafiğini görürsünüz.</p>
+<div class="tablo" tabindex="0" role="region" aria-label="Kalem kodları"><table><thead><tr><th scope="col">Altın</th><th scope="col">Kod</th><th scope="col">Fiyat birimi</th></tr></thead><tbody>
+<tr><td><a href="https://mehis.com.tr/gram-altin-fiyati">Gram altın (24 ayar)</a></td><td><code>kulce-kulce-1</code></td><td>gram</td></tr>
+<tr><td><a href="https://mehis.com.tr/kulce-altin-fiyati">Külçe altın</a></td><td><code>kulce-kulce-5-10</code><code>kulce-kulce-20</code><code>kulce-kulce-50-100</code><code>kulce-kulce-250-1000</code></td><td>gram</td></tr>
+<tr><td><a href="https://mehis.com.tr/22-ayar-gram-altin-fiyati">22 ayar gram altın</a></td><td><code>islenmis-gram22</code></td><td>gram</td></tr>
+<tr><td><a href="https://mehis.com.tr/22-ayar-bilezik-fiyati">22 ayar bilezik</a></td><td><code>islenmis-bilezik22</code><code>islenmis-bilezik22rsc</code></td><td>gram</td></tr>
+<tr><td><a href="https://mehis.com.tr/14-ayar-altin-fiyati">14 ayar altın</a></td><td><code>islenmis-ayar14</code></td><td>gram</td></tr>
+<tr><td><a href="https://mehis.com.tr/ceyrek-altin-fiyati">Çeyrek altın</a></td><td><code>zyeni-ceyrek</code><code>zeski-ceyrek</code></td><td>adet, 1,754 gram</td></tr>
+<tr><td><a href="https://mehis.com.tr/yarim-altin-fiyati">Yarım altın</a></td><td><code>zyeni-yarim</code><code>zeski-yarim</code></td><td>adet, 3,508 gram</td></tr>
+<tr><td><a href="https://mehis.com.tr/tam-altin-fiyati">Tam altın</a></td><td><code>zyeni-tam</code><code>zeski-tam</code></td><td>adet, 7,016 gram</td></tr>
+<tr><td><a href="https://mehis.com.tr/ata-altin-fiyati">Ata altın</a></td><td><code>zyeni-ata</code><code>zeski-ata</code></td><td>adet, 7,216 gram</td></tr>
+<tr><td><a href="https://mehis.com.tr/gremse-altin-fiyati">Gremse altın</a></td><td><code>zyeni-gremse</code><code>zeski-gremse</code></td><td>adet, 17,54 gram</td></tr>
+</tbody></table></div></section>
+<section><h2>Kullanmadan önce</h2><ul class="kural"><li>Fiyatı gösterdiğiniz her sayfada, fiyatın yakınında görünür bir <a href="https://mehis.com.tr/fiyatlar">Kaynak: Mehis Kuyumculuk</a> bağlantısı bulunmalı. Bağlantıya <code>nofollow</code> ekleyebilirsiniz, kaldıramazsınız.</li><li>IP başına dakikada 10 istek hakkınız var. Yanıtı sunucunuzda 20 saniye saklayın, her ziyaretçi için yeniden sormayın.</li><li>Kalıcı anahtar kayıtta yazdığınız alan adında çalışır. Kendi bilgisayarınızda denemek için aynı e-postayla gelen 1 saatlik test anahtarını kullanın.</li><li>API yalnız altın fiyatı verir.</li><li>Fiyatlar bilgi içindir, alım satım teklifi değildir. Ayrıntılar <a href="https://mehis.com.tr/fiyat-api/sartlar">kullanım şartlarında</a>.</li></ul></section>
+<section><h2>Hazır örnekler</h2><p>Kopyalayıp çalıştırabileceğiniz dosyalar GitHub'da, MIT lisansıyla.</p>
+<ul class="ornek"><li><a href="https://github.com/CryptoMehis/ucretsiz-altin-fiyati-api/blob/main/ornekler/telegram_bot.py">Telegram botu</a><span><code>/altin</code> yazana güncel fiyatı söyler</span></li><li><a href="https://github.com/CryptoMehis/ucretsiz-altin-fiyati-api/blob/main/ornekler/nextjs-route.ts">Next.js</a><span>Anahtar sunucuda kalır, sayfaya sızmaz</span></li><li><a href="https://github.com/CryptoMehis/ucretsiz-altin-fiyati-api/blob/main/ornekler/php.php">PHP</a><span>Yanıtı 20 saniye dosyada saklar</span></li><li><a href="https://github.com/CryptoMehis/ucretsiz-altin-fiyati-api/blob/main/ornekler/widget.html">Fiyat kutusu</a><span>Kod yazmadan, WordPress'e de yapıştırılır</span></li><li><a href="https://github.com/CryptoMehis/ucretsiz-altin-fiyati-api/blob/main/ornekler/node.mjs">Node.js</a><span><code>npm i altin-fiyati</code> paketiyle</span></li><li><a href="https://github.com/CryptoMehis/ucretsiz-altin-fiyati-api/blob/main/ornekler/python.py">Python</a><span><code>pip install altin-fiyati</code> paketiyle</span></li></ul></section>
+<section class="iki"><div><h2>Yapay zekâ asistanına bağlayın</h2><p>Claude, Cursor ya da MCP destekleyen başka bir asistan, altın fiyatını doğrudan bu API'den okuyabilir. Claude Code için komut:</p></div>
+<div><pre tabindex="0"><code>claude mcp add --transport http altin \
+  https://api.mehis.com.tr/mcp \
+  --header "X-Mehis-Anahtar: $MEHIS_ANAHTAR"</code></pre><p class="not" style="margin-bottom:10px">Diğer asistanların <code>mcp.json</code> dosyası için:</p><pre tabindex="0"><code>{
+  "mcpServers": {
+    "altin": {
+      "url": "https://api.mehis.com.tr/mcp",
+      "headers": { "X-Mehis-Anahtar": "mhs_..." }
+    }
+  }
+}</code></pre></div></section>
+</main>
+<footer><p>Fiyatların kaynağı Burhaniye'deki <a href="https://mehis.com.tr/">Mehis Kuyumculuk</a>.</p><p><a href="https://github.com/CryptoMehis/ucretsiz-altin-fiyati-api">GitHub deposu</a>, <a href="https://mehis.com.tr/fiyat-api">tam doküman</a>, <a href="https://api.mehis.com.tr/openapi.json">OpenAPI dosyası</a></p></footer>
+<script src="app.js" defer></script>
+</body>
+</html>

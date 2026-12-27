@@ -3,11 +3,11 @@ import os
 from telegram.ext import Application, CommandHandler
 from altin_fiyati import AltinFiyati, fiyat_metni
 
-altin = AltinFiyati(os.environ["MEHIS_ANAHTAR"])  # 20 sn önbellekli; sohbet yoğun olsa da sınırı aşmaz
+istemci = AltinFiyati(os.environ["MEHIS_ANAHTAR"])  # 20 sn önbellekli; sohbet yoğun olsa da sınırı aşmaz
 
 
 async def altin(update, context):
-    y = altin.fiyatlar(kodlar=["islenmis-gram22", "zyeni-ceyrek", "zyeni-yarim", "zyeni-tam"])
+    y = istemci.fiyatlar(kodlar=["islenmis-gram22", "zyeni-ceyrek", "zyeni-yarim", "zyeni-tam"])
     await update.message.reply_text(fiyat_metni(y), disable_web_page_preview=True)  # son satır kaynak
 
 
