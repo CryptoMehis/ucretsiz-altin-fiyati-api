@@ -21,7 +21,7 @@ buy/sell prices in TRY, as JSON. Free key, no card, no paid tier.
 
 Pick items and copy ready code: https://cryptomehis.github.io/ucretsiz-altin-fiyati-api/ ([English](https://cryptomehis.github.io/ucretsiz-altin-fiyati-api/en/))
 
-Data source: the live price board of [Mehis Kuyumculuk](https://mehis.com.tr/fiyatlar), a jeweller in Burhaniye, Türkiye.
+Data source: the live price board of [Mehis Kuyumculuk](https://mehis.com.tr/fiyatlar), a jeweller in Burhaniye, Türkiye. Daily prices are also posted on Telegram (in Turkish): [t.me/mehisaltin](https://t.me/mehisaltin).
 
 ## Quick start
 
