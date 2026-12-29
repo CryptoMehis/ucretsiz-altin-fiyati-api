@@ -28,7 +28,7 @@ __all__ = [
     "tl",
     "KAYIT_URL",
 ]
-__version__ = "1.0.0"
+__version__ = "1.0.1"
 
 VARSAYILAN_TABAN = "https://api.mehis.com.tr"
 KAYIT_URL = "https://mehis.com.tr/fiyat-api/kayit"
@@ -139,7 +139,10 @@ def _guvenli_url(url: Optional[str]) -> str:
 
 
 def atif_html(url: str = _VARSAYILAN_ATIF, metin: str = "Mehis Kuyumculuk") -> str:
-    """Zorunlu kaynak bağlantısı (HTML). ``rel="nofollow"`` serbest; kaldırmak/gizlemek değil."""
+    """Zorunlu kaynak bağlantısı (HTML); kaldırılamaz, gizlenemez.
+
+    ``rel="nofollow"`` eklenmemesi rica edilir; şart değildir, isteyen ekleyebilir.
+    """
     return f'Kaynak: <a href="{html.escape(_guvenli_url(url), quote=True)}">{html.escape(metin or "Mehis Kuyumculuk")}</a>'
 
 

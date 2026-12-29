@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "altin-fiyati"
-version = "1.0.0"
+version = "1.0.1"
 description = "Free gold price API for Turkey: live gram gold, çeyrek, yarım, tam, 22/14 karat and bullion prices in TRY (JSON). Free key, attribution required. Ücretsiz altın fiyatı API’si: canlı gram altın, çeyrek, yarım, tam, 22/14 ayar ve külçe fiyatları (TL, JSON)."
 readme = "README.md"
 license = { text = "MIT" }

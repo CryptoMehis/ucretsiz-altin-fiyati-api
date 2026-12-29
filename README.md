@@ -14,7 +14,7 @@ buy/sell prices in TRY, as JSON. Free key, no card, no paid tier.
 | Data | Gold only: 22/14 karat gram gold, bracelets, çeyrek/yarım/tam/ata/gremse (old & new), bullion 1 g–1 kg. **No currency or silver rates.** |
 | Freshness | ~20 s |
 | Limit | 10 requests/min per IP — cache on your side |
-| Condition | Visible link "Kaynak: Mehis Kuyumculuk" next to displayed prices (`rel="nofollow"` allowed) |
+| Condition | Visible link "Kaynak: Mehis Kuyumculuk" next to displayed prices (please keep it without `rel="nofollow"`; optional) |
 | Specs | [OpenAPI](https://api.mehis.com.tr/openapi.json) · [llms.txt](https://mehis.com.tr/llms.txt) · [Docs](https://mehis.com.tr/fiyat-api) |
 | AI assistants | MCP server `https://api.mehis.com.tr/mcp` |
 | SDKs | `npm i altin-fiyati` · `pip install altin-fiyati` |
@@ -100,7 +100,8 @@ Wherever prices are displayed, keep a visible plain-HTML link:
 <a href="https://mehis.com.tr/fiyatlar">Kaynak: Mehis Kuyumculuk</a>
 ```
 
-`rel="nofollow"` is fine. Removing or hiding the link is not. Registered sites are checked weekly; if the link is
+Please keep the link as is, without `rel="nofollow"`. This is a request, not a condition: you may add it if you prefer.
+Removing or hiding the link is not allowed. Registered sites are checked weekly; if the link is
 missing you get an email and 7 days to restore it, otherwise the key is paused (it reopens automatically once the
 link is back). Full terms: https://mehis.com.tr/fiyat-api/sartlar
 
