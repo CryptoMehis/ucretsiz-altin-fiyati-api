@@ -41,8 +41,9 @@ CLI: `MEHIS_ANAHTAR=mhs_... npx altin-fiyati islenmis-gram22 zyeni-ceyrek`
 Each item: `{ kod, ad, grup, birim, url, alis, satis, paraBirimi, degisimYuzde }` (`alis` = buy, `satis` = sell).
 All codes: `https://api.mehis.com.tr/v1/kalemler`.
 
-**Attribution:** keep a visible link to Mehis Kuyumculuk where prices appear. `rel="nofollow"` is fine; removing or
-hiding it is not. Registered sites are checked weekly. Terms: https://mehis.com.tr/fiyat-api/sartlar
+**Attribution:** keep a visible link to Mehis Kuyumculuk where prices appear. Please keep it as is, without `rel="nofollow"`
+(a request, not a condition: you may add it). Removing or hiding the link is not allowed. Registered sites are checked
+weekly. Terms: https://mehis.com.tr/fiyat-api/sartlar
 
 **AI assistants:** MCP server `https://api.mehis.com.tr/mcp` (header `X-Mehis-Anahtar`) ·
 OpenAPI `https://api.mehis.com.tr/openapi.json`

@@ -157,7 +157,8 @@ function guvenliUrl(url: string): string {
 
 /**
  * Zorunlu atıf bağlantısı (HTML). Fiyatın göründüğü sayfada düz HTML olarak bulunmalı.
- * `rel="nofollow"` eklemek serbest; bağlantıyı kaldırmak veya gizlemek kullanım şartlarına aykırı.
+ * Bağlantıyı `rel="nofollow"` eklemeden koymanızı rica ederiz (şart değil, isterseniz ekleyebilirsiniz);
+ * bağlantıyı kaldırmak veya gizlemek kullanım şartlarına aykırı.
  */
 export function atifHtml(url: string = "https://mehis.com.tr/fiyatlar", metin = "Mehis Kuyumculuk"): string {
   return `Kaynak: <a href="${esc(guvenliUrl(url))}">${esc(metin || "Mehis Kuyumculuk")}</a>`;

@@ -38,8 +38,9 @@ Terminal: `MEHIS_ANAHTAR=mhs_... altin-fiyati islenmis-gram22 zyeni-ceyrek`
 | `fiyat_metni(y, kodlar=None)` | Plain text (Telegram/Discord bots) + source line |
 | `tl(n)` | `3.050,25 ₺` |
 
-**Attribution:** keep a visible link to Mehis Kuyumculuk where prices appear. `rel="nofollow"` is fine; removing or
-hiding it is not. Registered sites are checked weekly. Terms: https://mehis.com.tr/fiyat-api/sartlar
+**Attribution:** keep a visible link to Mehis Kuyumculuk where prices appear. Please keep it as is, without `rel="nofollow"`
+(a request, not a condition: you may add it). Removing or hiding the link is not allowed. Registered sites are checked
+weekly. Terms: https://mehis.com.tr/fiyat-api/sartlar
 
 **AI assistants:** MCP server `https://api.mehis.com.tr/mcp` (header `X-Mehis-Anahtar`) ·
 OpenAPI `https://api.mehis.com.tr/openapi.json`
